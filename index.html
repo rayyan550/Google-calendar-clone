@@ -826,6 +826,8 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   outline: 2px solid var(--blue);
   outline-offset: 1px;
 }
+/* only 12 AM moves down, so the sticky header does not cover it */
+.hour-label:first-child, .week-hour-label:first-child { transform: translateY(2px); }
 </style>
 </head>
 <body>
